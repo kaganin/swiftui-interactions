@@ -57,4 +57,4 @@ See [third-party notices](../../THIRD_PARTY_NOTICES.md) for the audio sources an
 
 ## Reuse
 
-Commercial use is allowed under the [project license](../../LICENSE). Link to [kagan.in](https://kagan.in) in your app’s About/Credits screen, or obtain written permission to omit the credit. See [attribution examples](../../ATTRIBUTION.md). The separately licensed burst audio retains its own terms.
+Commercial use is allowed under the [MIT license](../../LICENSE). Retain the copyright and license notice; no visible credit or website link is required. The separately licensed burst audio retains its own terms.

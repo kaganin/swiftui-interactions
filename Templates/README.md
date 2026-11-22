@@ -30,4 +30,4 @@ Document known limitations and accessibility behavior. Identify what was actuall
 
 Link every external asset’s source and license. Do not relicense someone else’s assets.
 
-For original project material, follow the repository’s LICENSE and ATTRIBUTION.md: link to https://kagan.in (no separate personal name or social profile is required), or obtain written permission to omit the visible credit.
+Original project material uses the repository’s [MIT license](../LICENSE). Retain its copyright and license notice; no visible credit or website link is required.

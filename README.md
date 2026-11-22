@@ -18,8 +18,8 @@ blow into your iphone’s microphone to inflate a soft pink bubble. tilt the pho
 
 [open the experiment →](Experiments/Bubblegum/README.md)
 
-## license and credits
+## license
 
-original code and project-owned assets use the custom [swiftui interactions attribution license](LICENSE). **commercial use is allowed. link to [kagan.in](https://kagan.in) in your product’s about/credits screen, or obtain written permission to omit that credit.** you can keep your own app’s source private.
+original code and project-owned assets are available under the [MIT license](LICENSE).
 
-see [attribution.md](ATTRIBUTION.md) for a copyable credit, placement examples, and permission requests. this is a custom license, not an osi-approved open-source license. the bundled sound has separate conditions in [third_party_notices.md](THIRD_PARTY_NOTICES.md).
+the bundled sound has separate conditions in [third_party_notices.md](THIRD_PARTY_NOTICES.md).

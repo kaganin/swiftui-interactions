@@ -20,4 +20,4 @@ Physical-device builds require your own Apple development team and bundle identi
 
 ## Licensing contributions
 
-Submit only work you have the right to contribute. Your original contributions must be offered under this repository’s [license](LICENSE), with separately licensed material identified in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). You retain your copyright. A permission from Kağan to omit the project credit does not waive another right holder’s separate rights or asset conditions.
+Submit only work you have the right to contribute. Your original contributions must be offered under this repository’s [MIT license](LICENSE), with separately licensed material identified in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). You retain your copyright. The project’s MIT license does not replace third-party licenses or asset conditions.
