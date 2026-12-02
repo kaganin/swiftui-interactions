@@ -22,7 +22,7 @@ view-once voice messages in telegram ios disappear in flames instead of fading i
 
 blow into your iphone’s microphone to inflate a soft pink bubble. tilt the phone to make it sway, then keep blowing until the membrane tears and sticks to the glass.
 
-<img src="Media/bubblegum.gif" width="360" alt="bubble gum inflating and bursting on an iPhone">
+<img src="Media/bubblegum.webp" width="360" alt="bubble gum inflating and bursting on an iPhone">
 
 **swiftui · metal · avaudioengine · core motion**
 
