@@ -8,6 +8,16 @@ like it? 🌟 [leave a star on github](https://github.com/kaganin/swiftui-intera
 
 want to follow my journey? 🔗 [find me on x](https://x.com/kaganin).
 
+## burn after listening
+
+view-once voice messages in telegram ios disappear in flames instead of fading into dust. the waveform burns down like a fuse while you listen, and once it finishes, a metal flame sweeps up through the bubble and leaves only an expired message behind.
+
+<img src="https://raw.githubusercontent.com/kaganin/telegram-experiments/main/Media/view-once-voice-burn.gif" width="360" alt="view-once voice message burning upward in Telegram iOS">
+
+**swift · uikit · metal · core animation**
+
+[open the experiment →](https://github.com/kaganin/telegram-experiments)
+
 ## bubble gum
 
 blow into your iphone’s microphone to inflate a soft pink bubble. tilt the phone to make it sway, then keep blowing until the membrane tears and sticks to the glass.
@@ -17,10 +27,6 @@ blow into your iphone’s microphone to inflate a soft pink bubble. tilt the pho
 **swiftui · metal · avaudioengine · core motion**
 
 [open the experiment →](Experiments/Bubblegum/README.md)
-
-## elsewhere
-
-also building native uikit and metal experiments inside telegram ios in [telegram-experiments](https://github.com/kaganin/telegram-experiments).
 
 ## license
 
