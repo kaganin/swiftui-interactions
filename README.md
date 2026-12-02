@@ -18,6 +18,10 @@ blow into your iphone’s microphone to inflate a soft pink bubble. tilt the pho
 
 [open the experiment →](Experiments/Bubblegum/README.md)
 
+## elsewhere
+
+also building native uikit and metal experiments inside telegram ios in [telegram-experiments](https://github.com/kaganin/telegram-experiments).
+
 ## license
 
 original code and project-owned assets are available under the [MIT license](LICENSE).
